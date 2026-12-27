@@ -1,0 +1,28 @@
+# VIDEOFORGE — keep sources, drop runtime artifacts
+node_modules/
+dist/
+build/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# runtime state (never commit media, models, caches, DB)
+data/
+tools/node-v*/
+tools/hyperframes-cache/
+tools/piper-voices/
+tools/blender-*/
+tools/manim_scenes/media/
+tools/synthetic_ref/
+
+# large binaries
+*.mp4
+*.wav
+*.onnx
+*.safetensors
+
+# packaging
+*.egg-info/
+*.tsbuildinfo
